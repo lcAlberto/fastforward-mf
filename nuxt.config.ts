@@ -10,6 +10,10 @@ export default defineNuxtConfig({
     preset: 'cloudflare-pages'
   },
 
+  runtimeConfig: {
+    resendApiKey: ''
+  },
+
   modules: [
     // '@nuxtjs/tailwindcss'
   ],
